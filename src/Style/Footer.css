@@ -1,0 +1,11 @@
+.footer{
+    position: fixed;
+    bottom: 0;
+    background-color: #1e293b;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    font-weight: 300;
+    color: #ffffff;
+    font-size: 1.23rem;
+}
